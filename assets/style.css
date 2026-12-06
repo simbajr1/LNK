@@ -2827,6 +2827,9 @@ footer {
 .nav .nav-cta {
   display: none;
 }
+.nav #menu .menu-collaborate {
+  display: none;
+}
 @media (min-width: 1001px) {
   .nav {
     display: grid;
@@ -3333,7 +3336,26 @@ footer.site-footer .footer-bottom .sm {
     color: #fff;
   }
 
+  .nav #menu .menu-collaborate {
+    display: list-item;
+  }
+
+  .nav #menu .menu-collaborate a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    width: fit-content;
+    padding: 12px 16px;
+    border: 1px solid #fff;
+    border-radius: 999px;
+    font-size: 1.15rem;
+  }
+
   .nav ul li:not(:last-child) a {
+    border-bottom: 1px solid #fff;
+  }
+
+  .nav ul .menu-collaborate a {
     border-bottom: 1px solid #fff;
   }
 }
