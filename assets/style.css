@@ -3340,22 +3340,7 @@ footer.site-footer .footer-bottom .sm {
     display: list-item;
   }
 
-  .nav #menu .menu-collaborate a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    width: fit-content;
-    padding: 12px 16px;
-    border: 1px solid #fff;
-    border-radius: 999px;
-    font-size: 1.15rem;
-  }
-
   .nav ul li:not(:last-child) a {
-    border-bottom: 1px solid #fff;
-  }
-
-  .nav ul .menu-collaborate a {
     border-bottom: 1px solid #fff;
   }
 }
@@ -3468,5 +3453,19 @@ footer .brand-nexus {
     margin-right: auto;
     padding-right: 10px;
     padding-bottom: 70px;
+  }
+}
+
+@media (max-width: 720px) {
+  html {
+    font-size: 90%;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.25rem, 8.5vw, 3.6rem);
   }
 }
